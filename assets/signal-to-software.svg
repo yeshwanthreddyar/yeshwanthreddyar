@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 370" role="img" aria-labelledby="title desc">
+<title id="title">From signal to software</title>
+<desc id="desc">Yeshwanth Reddy A R's project index, with diagrams for pose tracking, application workflows, and analytical dashboards.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#294d52" stroke-opacity=".18"/></pattern>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#236169" stroke-width="1"/></pattern>
+</defs>
+<rect width="1080" height="370" rx="20" fill="#efece0"/>
+<rect x="19" y="19" width="1042" height="332" rx="13" fill="url(#grid)" stroke="#45646a"/>
+<rect x="44" y="43" width="992" height="42" rx="4" fill="#1c373d"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#f6efde"><text x="62" y="69">YR / FIELD NOTES</text><text x="1019" y="69" text-anchor="end">BENGALURU / PROJECT INDEX</text></g>
+<g font-family="system-ui,Arial,sans-serif" fill="#1c373d">
+ <text x="46" y="147" font-size="59" font-weight="900" letter-spacing="-2.9">From signal to software.</text>
+ <text x="49" y="184" font-size="22" font-weight="650">Yeshwanth Reddy A R</text>
+ <path d="M45 201h990" stroke="#45646a" stroke-dasharray="5 6"/>
+</g>
+<g transform="translate(44 218)">
+ <rect width="320" height="108" rx="4" fill="#dce8de" stroke="#486b61"/>
+ <path d="M32 83V28h79v55z" fill="none" stroke="#45646a" stroke-dasharray="4 4"/>
+ <g stroke="#a84a2e" stroke-width="4" stroke-linecap="round" fill="none"><circle cx="67" cy="39" r="6"/><path d="m68 48-9 18 22 7 12 10M59 66l-8 17m17-35 21 5 13-9m-34 4-14 5-10-7"/></g>
+ <text x="135" y="48" font-family="ui-monospace,monospace" font-size="13" font-weight="700" fill="#a5442b">01 / CAPTURE</text>
+ <text x="132" y="76" font-family="system-ui,sans-serif" font-size="19" font-weight="780" fill="#1c373d">Pose &amp; language</text>
+</g>
+<g transform="translate(380 218)">
+ <rect width="320" height="108" rx="4" fill="#f3e2c9" stroke="#95694d"/>
+ <g fill="#f3e2c9" stroke="#93452e" stroke-width="2"><path d="M38 38h40v29H38zM92 52h25v29H92z"/><path fill="none" d="M78 54h14m-44 1 7 5 12-13m29 18h16m-16 6h12"/></g>
+ <text x="135" y="48" font-family="ui-monospace,monospace" font-size="13" font-weight="700" fill="#a5442b">02 / BUILD</text>
+ <text x="132" y="76" font-family="system-ui,sans-serif" font-size="19" font-weight="780" fill="#1c373d">Apps &amp; workflows</text>
+</g>
+<g transform="translate(716 218)">
+ <rect width="320" height="108" rx="4" fill="#d5e4e7" stroke="#46636c"/>
+ <path d="M42 33v48h75" fill="none" stroke="#236169" stroke-width="2"/>
+ <path d="M51 65h13v16H51zM73 52h13v29H73zM95 38h13v43H95z" fill="url(#hatch)" stroke="#236169" stroke-width="2"/>
+ <text x="135" y="48" font-family="ui-monospace,monospace" font-size="13" font-weight="700" fill="#285b65">03 / EXPLAIN</text>
+ <text x="132" y="76" font-family="system-ui,sans-serif" font-size="19" font-weight="780" fill="#1c373d">Dashboards &amp; BI</text>
+</g>
+</svg>
