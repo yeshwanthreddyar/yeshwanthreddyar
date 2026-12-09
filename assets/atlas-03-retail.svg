@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 173" role="img" aria-labelledby="t">
+<title id="t">Retail Store Analytics</title><rect width="1080" height="173" rx="15" fill="#dce9ee"/>
+<rect x="13" y="13" width="1054" height="147" rx="8" fill="none" stroke="#2d6273" opacity=".5"/>
+<path d="M129 14v145m594-145v145" stroke="#2d6273" opacity=".48"/>
+<path d="M51 130h35m-17-16v32" stroke="#2d6273" opacity=".6"/>
+<text x="69" y="90" text-anchor="middle" fill="#2d6273" font-family="system-ui,sans-serif" font-size="40" font-weight="900">03</text>
+<text x="154" y="50" font-family="ui-monospace,monospace" letter-spacing="2" font-size="13" font-weight="800" fill="#2d6273">POWER BI / DATA ANALYTICS</text>
+<text x="151" y="99" font-family="system-ui,Arial,sans-serif" letter-spacing="-1.3" font-size="38" font-weight="900" fill="#203944">Retail Store Analytics</text>
+<text x="154" y="132" font-family="system-ui,Arial,sans-serif" font-size="17" font-weight="600" fill="#203944">From a sales model to DAX trends and drill-downs.</text>
+<rect x="769" y="28" width="225" height="120" rx="8" fill="#f5f1e4" stroke="#547b8c"/><path d="M793 47v77h175M794 68h174m-174 21h174m-174 21h174" fill="none" stroke="#a1b7bb"/><path d="M811 105h18v18h-18zm33-16h18v34h-18zm33 8h18v26h-18zm33-32h18v58h-18zm34-16h18v74h-18z" fill="#609296"/><path d="m816 96 38-18 32 4 33-23 33-18" fill="none" stroke="#a7583c" stroke-width="3"/><circle cx="952" cy="41" r="4" fill="#a7583c"/><path d="M1020 38h19v19m0-19-22 22" fill="none" stroke="#2d6273" stroke-width="3" stroke-linecap="round"/>
+</svg>
