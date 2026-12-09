@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 455" role="img" aria-labelledby="t d">
+<title id="t">Yeshwanth Reddy A R, Project Atlas</title><desc id="d">An illustrated cover showing a pose-tracking figure, a web application, and a dashboard in overlapping isometric layers.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#b5cfce" stroke-opacity=".18"/></pattern>
+<pattern id="ticks" width="12" height="7" patternUnits="userSpaceOnUse"><path d="M0 0v6" stroke="#dae8df" stroke-opacity=".65"/></pattern>
+<pattern id="stripes" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v7" stroke="#4a4c3d" stroke-width="1"/></pattern>
+<clipPath id="edge"><rect width="1080" height="455" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1080" height="455" fill="#203a3d"/><rect x="620" width="460" height="455" fill="url(#grid)"/>
+<path d="M619 0v455M0 380h1080" stroke="#577373"/><path d="m622 270 445-225m-445 270 445-225m-390 318 390-211" fill="none" stroke="#9fc0b7" opacity=".28" stroke-dasharray="3 7"/>
+<rect x="43" y="38" width="995" height="379" rx="14" fill="none" stroke="#8caaa2" opacity=".6"/><path d="M66 92H590" stroke="#6e8b82"/>
+<rect x="65" y="56" width="75" height="25" rx="2" fill="#f6b05f"/><text x="103" y="73" text-anchor="middle" font-family="monospace" font-size="13" font-weight="800" fill="#233a3c">YR / AR</text>
+<text x="154" y="73" fill="#dceee0" font-family="ui-monospace,monospace" font-size="14" font-weight="700" letter-spacing="3">PROJECT ATLAS • BENGALURU</text>
+<g font-family="system-ui,Arial,sans-serif" font-weight="900" fill="#f8f1df">
+<text x="64" y="162" letter-spacing="-3.8" font-size="70">Yeshwanth</text>
+<text x="64" y="235" letter-spacing="-3.8" font-size="70">Reddy A R</text>
+</g>
+<path d="M67 258h237" stroke="#f6b05f" stroke-width="5"/>
+<text x="65" y="306" fill="#fdf3de" font-family="system-ui,Arial,sans-serif" font-size="25" font-weight="650">Code you can use.</text>
+<text x="65" y="340" fill="#fdf3de" font-family="system-ui,Arial,sans-serif" font-size="25" font-weight="650">Data you can read.</text>
+<g font-family="ui-monospace,monospace" font-size="12" font-weight="700" letter-spacing="1.1" fill="#c4dbcf"><text x="66" y="406">01 / SOFTWARE</text><text x="245" y="406">02 / APPLIED AI</text><text x="432" y="406">03 / ANALYTICS</text></g>
+<g stroke-linejoin="round" stroke-width="1.8">
+ <path d="M637 330 806 240l199 65-178 102z" fill="#142a2f" opacity=".75"/>
+ <path d="M655 309 820 218l174 63-171 97z" fill="#c7ded4" stroke="#213a3d"/><path d="M655 309v14l168 75v-20z" fill="#87ada5" stroke="#213a3d"/><path d="M823 378v20l171-97v-20z" fill="#759a93" stroke="#213a3d"/>
+ <path d="m686 296 136-76 142 55-145 81z" fill="url(#stripes)" opacity=".47"/>
+ <path d="M671 255 812 180l135 47-140 80z" fill="#eead65" stroke="#213a3d"/><path d="M671 255v14l136 54v-16z" fill="#be6748" stroke="#213a3d"/><path d="M807 307v16l140-80v-16z" fill="#d98357" stroke="#213a3d"/>
+ <path d="m702 253 110-60 94 34-110 63z" fill="#eac07e" stroke="#664638"/><path d="m720 256 46-25m-28 31 26-14m91-18 27-15" fill="none" stroke="#805045" stroke-width="2.5"/>
+ <path d="m733 143 132-68 0 108-132 70z" fill="#f6e5c9" stroke="#203a3d"/><path d="m865 75 11 5v108l-143 76v-11l132-70z" fill="#aa674b" stroke="#203a3d"/>
+ <path d="m742 147 114-58v84l-114 60z" fill="#29474b" stroke="#203a3d"/>
+ <path d="m743 199 113-58m-113 76 113-59" stroke="#8eaca1" stroke-dasharray="4 4"/>
+ <g fill="none" stroke="#f6b05f" stroke-width="4" stroke-linecap="round"><path d="m792 159-13 18 22 0 12 15m-34-15-14 20m27-38 20-1 15-16m-35 17-15 3-10-5"/><ellipse cx="800" cy="145" rx="6" ry="7"/></g>
+ <g fill="#e1efe6"><circle cx="779" cy="177" r="2.8"/><circle cx="792" cy="159" r="2.8"/><circle cx="812" cy="158" r="2.8"/><circle cx="801" cy="177" r="2.8"/></g>
+ <path d="M925 178v-42l76-40v41z" fill="#bfded6" stroke="#203a3d"/><path d="m934 167 10-6v-12l-10 6zm17-9 10-5v-21l-10 6zm17-9 10-5v-28l-10 6zm17-9 9-5v-29l-9 5z" fill="#37747b"/>
+</g>
+<path d="M643 67h71v7h-71zm297 336h69v7h-69z" fill="url(#ticks)"/>
+<g fill="#f6b05f"><circle cx="1009" cy="71" r="5"/><circle cx="677" cy="143" r="4"/><circle cx="918" cy="358" r="4"/></g>
+</g></svg>
