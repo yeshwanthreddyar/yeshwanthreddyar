@@ -1,33 +1,29 @@
 # Yeshwanth Reddy A R
 
-![From signal to software: a project index for pose tracking, web applications, and analytics](assets/signal-to-software.svg)
+[![Project Atlas by Yeshwanth Reddy A R: software, applied AI, and analytics](assets/project-atlas-cover.svg)](https://yeshwanth-portfolio.onrender.com/)
 
-I’m a 2026 Computer Science and Engineering graduate based in Bengaluru. My projects start with three different inputs: a camera frame, a sentence, or a spreadsheet. I like turning each into something a person can use.
+I’m a Computer Science and Engineering graduate in Bengaluru. I build Python apps, experiment with camera and language models, and make Power BI reports people can explore.
 
-[Explore my live portfolio](https://yeshwanth-portfolio.onrender.com/) · [See the Django source](https://github.com/yeshwanthreddyar/Portfolio)
+**[Open my portfolio ↗](https://yeshwanth-portfolio.onrender.com/)**
 
-## 01 / Capture a signal
+## The project gallery
 
-**[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** · Python, FastAPI, MediaPipe, SQLite  
-Camera-assisted rep counting and form feedback for supported exercises, with timers or manual counting where the camera isn’t the right tool. The same app keeps workout history and nutrition logs.
+[![01 — AI Gym Coach: movement in, feedback out](assets/atlas-01-gym.svg)](https://github.com/yeshwanthreddyar/AI-Gym-Coach)
 
-**Multilingual Video Generation & Semantic Action Recognition** · Python, PyTorch, M2M100, Edge TTS  
-An academic project that turns English text into regional-language narration and video, then classifies actions in video. Find it under Web & AI in my [portfolio](https://yeshwanth-portfolio.onrender.com/).
+**[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** turns webcam pose landmarks into rep counts and form cues for supported exercises. It also keeps training history and offers manual and timer modes.
 
-## 02 / Build the interface
+[![02 — Django Portfolio: a live site for web, AI, and BI projects](assets/atlas-02-django.svg)](https://github.com/yeshwanthreddyar/Portfolio)
 
-**[Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)** · Django, HTML, CSS, JavaScript  
-Django renders the project cards; JavaScript adds filters and motion. The cards remain visible with JavaScript off.
+**[Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)** uses server-rendered project cards and browser-side filters. You can still read the projects with JavaScript off.
 
-**[BankBot](https://github.com/yeshwanthreddyar/bankbot)** · Flask, SQLite  
-An educational banking simulator. The chat endpoint uses keyword rules and session state to keep track of where a conversation is.
+[![03 — Retail Store Analytics: a Power BI dashboard with DAX trends and drill-downs](assets/atlas-03-retail.svg)](https://github.com/yeshwanthreddyar/Retail-Store)
 
-## 03 / Make the data readable
+**[Retail Store Analytics](https://github.com/yeshwanthreddyar/Retail-Store)** models sales by product, customer, and store, with DAX measures for month-, quarter-, and year-to-date reporting.
 
-| Report | What you can explore |
-|---|---|
-| [Retail Store](https://github.com/yeshwanthreddyar/Retail-Store) | Sales and profit by product, customer, or store, with DAX period-to-date measures. |
-| [Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore) | How profitability varies by region, category, customer segment, and ship mode. |
-| [Real Estate](https://github.com/yeshwanthreddyar/Real_estate) | How location and property categories relate to sales performance. |
+## More from the workbench
 
-**Tools I reach for:** Python, Django, Flask, FastAPI, JavaScript, React.js, Git · PyTorch, MediaPipe, OpenCV · SQL, MySQL, pandas, Power BI, Power Query, DAX.
+- **[BankBot](https://github.com/yeshwanthreddyar/bankbot):** Flask banking simulation with a rules-based chat flow and session state.
+- **[Multilingual video and action recognition](https://yeshwanth-portfolio.onrender.com/):** Academic pipeline for regional-language narration, video generation, and action classification.
+- **[Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore)** and **[Real Estate](https://github.com/yeshwanthreddyar/Real_estate):** Power BI reports exploring profitability, shipping mode, property categories, and location.
+
+**Toolkit:** Python · Django · Flask · FastAPI · React.js · Git · PyTorch · MediaPipe · OpenCV · MySQL · pandas · Power BI · Power Query · DAX
