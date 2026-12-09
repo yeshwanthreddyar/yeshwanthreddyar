@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 173" role="img" aria-labelledby="t">
+<title id="t">AI Gym Coach</title><rect width="1080" height="173" rx="15" fill="#e7eade"/>
+<rect x="13" y="13" width="1054" height="147" rx="8" fill="none" stroke="#a64e33" opacity=".5"/>
+<path d="M129 14v145m594-145v145" stroke="#a64e33" opacity=".48"/>
+<path d="M51 130h35m-17-16v32" stroke="#a64e33" opacity=".6"/>
+<text x="69" y="90" text-anchor="middle" fill="#a64e33" font-family="system-ui,sans-serif" font-size="40" font-weight="900">01</text>
+<text x="154" y="50" font-family="ui-monospace,monospace" letter-spacing="2" font-size="13" font-weight="800" fill="#a64e33">COMPUTER VISION / PERSONAL TOOLS</text>
+<text x="151" y="99" font-family="system-ui,Arial,sans-serif" letter-spacing="-1.3" font-size="38" font-weight="900" fill="#203d3a">AI Gym Coach</text>
+<text x="154" y="132" font-family="system-ui,Arial,sans-serif" font-size="17" font-weight="600" fill="#203d3a">Movement in. Feedback out.</text>
+<rect x="760" y="29" width="241" height="122" rx="10" fill="#2b4845"/><g stroke="#b7dacc" opacity=".6" fill="none" stroke-dasharray="4 4"><path d="M777 43h207v93H777zM810 43v93m37-93v93m37-93v93m37-93v93m37-93v93M777 72h207m-207 34h207"/></g><g fill="none" stroke="#f9b169" stroke-width="5" stroke-linecap="round"><circle cx="876" cy="61" r="7"/><path d="m878 73-17 21 25 10 20 20m-45-30-26 12-10 19m53-52 27 5 23-16m-50 11-25 2-20-13"/></g><g fill="#edf1df"><circle cx="861" cy="94" r="4"/><circle cx="878" cy="73" r="4"/><circle cx="905" cy="78" r="4"/></g><path d="M1020 38h19v19m0-19-22 22" fill="none" stroke="#a64e33" stroke-width="3" stroke-linecap="round"/>
+</svg>
