@@ -1,29 +1,26 @@
-# Yeshwanth Reddy A R
+[![Field Notes · Yeshwanth Reddy A R · Python, applied AI, analytics](profile-looks/field-notes.svg)](https://yeshwanth-portfolio.onrender.com/)
 
-[![Project Atlas by Yeshwanth Reddy A R: software, applied AI, and analytics](assets/project-atlas-cover.svg)](https://yeshwanth-portfolio.onrender.com/)
+I’m **Yeshwanth Reddy A R**, a Computer Science and Engineering graduate in Bengaluru. I work across Python web apps, computer vision, and data analysis. Here’s what that looks like in code.
 
-I’m a Computer Science and Engineering graduate in Bengaluru. I build Python apps, experiment with camera and language models, and make Power BI reports people can explore.
+**[Visit my portfolio ↗](https://yeshwanth-portfolio.onrender.com/)** · [Browse repositories](https://github.com/yeshwanthreddyar?tab=repositories)
 
-**[Open my portfolio ↗](https://yeshwanth-portfolio.onrender.com/)**
+## Three projects to start with
 
-## The project gallery
+> **01 / Computer vision · [AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)**  
+> Follow a rep from webcam pose landmarks to a count and form cue. Manual and timer modes work without the camera.
 
-[![01 — AI Gym Coach: movement in, feedback out](assets/atlas-01-gym.svg)](https://github.com/yeshwanthreddyar/AI-Gym-Coach)
+> **02 / Web engineering · [Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)**  
+> Explore a server-rendered Django site with project filters in the browser. The project listings are still readable with JavaScript off.
 
-**[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** turns webcam pose landmarks into rep counts and form cues for supported exercises. It also keeps training history and offers manual and timer modes.
-
-[![02 — Django Portfolio: a live site for web, AI, and BI projects](assets/atlas-02-django.svg)](https://github.com/yeshwanthreddyar/Portfolio)
-
-**[Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)** uses server-rendered project cards and browser-side filters. You can still read the projects with JavaScript off.
-
-[![03 — Retail Store Analytics: a Power BI dashboard with DAX trends and drill-downs](assets/atlas-03-retail.svg)](https://github.com/yeshwanthreddyar/Retail-Store)
-
-**[Retail Store Analytics](https://github.com/yeshwanthreddyar/Retail-Store)** models sales by product, customer, and store, with DAX measures for month-, quarter-, and year-to-date reporting.
+> **03 / Data analytics · [Retail Store Analytics](https://github.com/yeshwanthreddyar/Retail-Store)**  
+> Open the Power BI model to see how product, customer, and store dimensions support month-, quarter-, and year-to-date reporting.
 
 ## More from the workbench
 
-- **[BankBot](https://github.com/yeshwanthreddyar/bankbot):** Flask banking simulation with a rules-based chat flow and session state.
-- **[Multilingual video and action recognition](https://yeshwanth-portfolio.onrender.com/):** Academic pipeline for regional-language narration, video generation, and action classification.
-- **[Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore)** and **[Real Estate](https://github.com/yeshwanthreddyar/Real_estate):** Power BI reports exploring profitability, shipping mode, property categories, and location.
+- [BankBot](https://github.com/yeshwanthreddyar/bankbot) · Flask banking simulation with rules-based chat and session state.
+- [Multilingual video pipeline](https://yeshwanth-portfolio.onrender.com/) · Academic work on regional-language narration, video generation, and action recognition.
+- [Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore) and [Real Estate](https://github.com/yeshwanthreddyar/Real_estate) · More Power BI reporting.
 
 **Toolkit:** Python · Django · Flask · FastAPI · React.js · Git · PyTorch · MediaPipe · OpenCV · MySQL · pandas · Power BI · Power Query · DAX
+
+<sub>Alternate layouts: <a href="profile-looks/systems-lab.md">Systems Lab</a> · <a href="profile-looks/workshop-shell.md">Workshop Shell</a></sub>
