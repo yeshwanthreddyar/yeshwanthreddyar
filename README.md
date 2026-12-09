@@ -1,28 +1,33 @@
 # Yeshwanth Reddy A R
 
-![Yeshwanth Reddy A R — Python, Django, and applied AI](assets/engineering-desk.svg)
+![From signal to software: a project index for pose tracking, web applications, and analytics](assets/signal-to-software.svg)
 
-**Python & Django developer · Applied AI projects · Bengaluru, India**
+I’m a 2026 Computer Science and Engineering graduate based in Bengaluru. My projects start with three different inputs: a camera frame, a sentence, or a spreadsheet. I like turning each into something a person can use.
 
-I build web apps and data tools that make an idea usable: a Django site you can browse, a video pipeline you can run, or a dashboard you can explore.
+[Explore my live portfolio](https://yeshwanth-portfolio.onrender.com/) · [See the Django source](https://github.com/yeshwanthreddyar/Portfolio)
 
-[Visit my portfolio](https://yeshwanth-portfolio.onrender.com/) · [Explore my repositories](https://github.com/yeshwanthreddyar?tab=repositories)
+## 01 / Capture a signal
 
-## Selected work
+**[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** · Python, FastAPI, MediaPipe, SQLite  
+Camera-assisted rep counting and form feedback for supported exercises, with timers or manual counting where the camera isn’t the right tool. The same app keeps workout history and nutrition logs.
 
-| Project | What to look at |
+**Multilingual Video Generation & Semantic Action Recognition** · Python, PyTorch, M2M100, Edge TTS  
+An academic project that turns English text into regional-language narration and video, then classifies actions in video. Find it under Web & AI in my [portfolio](https://yeshwanth-portfolio.onrender.com/).
+
+## 02 / Build the interface
+
+**[Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)** · Django, HTML, CSS, JavaScript  
+Django renders the project cards; JavaScript adds filters and motion. The cards remain visible with JavaScript off.
+
+**[BankBot](https://github.com/yeshwanthreddyar/bankbot)** · Flask, SQLite  
+An educational banking simulator. The chat endpoint uses keyword rules and session state to keep track of where a conversation is.
+
+## 03 / Make the data readable
+
+| Report | What you can explore |
 |---|---|
-| [Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio) | Server-rendered project gallery with client-side filtering and a live Render deployment. |
-| [AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach) | In-browser pose tracking for workout reps and form feedback, with a FastAPI backend. |
-| [BankBot](https://github.com/yeshwanthreddyar/bankbot) | A Flask banking demo with a conversational interface built around rules and session state. |
-| [Retail Store Analytics](https://github.com/yeshwanthreddyar/Retail-Store) | A Power BI sales model with DAX measures for month-, quarter-, and year-to-date reporting. |
+| [Retail Store](https://github.com/yeshwanthreddyar/Retail-Store) | Sales and profit by product, customer, or store, with DAX period-to-date measures. |
+| [Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore) | How profitability varies by region, category, customer segment, and ship mode. |
+| [Real Estate](https://github.com/yeshwanthreddyar/Real_estate) | How location and property categories relate to sales performance. |
 
-## What I work with
-
-- **Web development:** Python, Django, Flask, FastAPI, JavaScript, React.js, Git
-- **Applied AI:** PyTorch, OpenCV, MediaPipe
-- **Data and reporting:** SQL, MySQL, pandas, Power BI, Power Query, DAX
-
-## Currently exploring
-
-Multi-tenant Django apps, transaction-safe booking and inventory workflows, and audit dashboards that make admin activity easier to review.
+**Tools I reach for:** Python, Django, Flask, FastAPI, JavaScript, React.js, Git · PyTorch, MediaPipe, OpenCV · SQL, MySQL, pandas, Power BI, Power Query, DAX.
