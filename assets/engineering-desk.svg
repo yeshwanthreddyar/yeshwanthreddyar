@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+<title id="title">Engineering desk: Python, Django, and applied AI</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a8c8d4" stroke-opacity=".22"/></pattern></defs>
+<rect width="1000" height="300" rx="24" fill="#163745"/><rect width="1000" height="300" rx="24" fill="url(#grid)"/>
+<rect x="36" y="35" width="590" height="230" rx="17" fill="#163745" stroke="#587786"/>
+<path d="M59 81H603" stroke="#587786"/><circle cx="64" cy="58" r="4" fill="#ffbc80"/><circle cx="80" cy="58" r="4" fill="#f8d29b"/><circle cx="96" cy="58" r="4" fill="#cce7e3"/>
+<g font-family="system-ui, sans-serif" fill="#fff6e8"><text x="60" y="110" font-size="13" font-weight="700" letter-spacing="3" fill="#efc293">PORTFOLIO / ENGINEERING DESK</text><text x="60" y="164" font-size="43" font-weight="760">Yeshwanth Reddy</text><text x="60" y="206" font-size="25">Python · Django · Applied AI</text><text x="60" y="239" font-size="13" letter-spacing="3" fill="#bad5d7">BENGALURU, INDIA</text></g>
+<g stroke-linejoin="round" stroke-width="2" stroke="#163745"><path d="M656 179 808 97l154 82-154 86z" fill="#365766"/><path d="m682 161 126-70 125 70-125 70z" fill="#f7d29c"/><path d="M682 161v20l126 71v-21z" fill="#b86e49"/><path d="M808 231v21l125-71v-20z" fill="#db9463"/><path d="m716 132 92-52 92 52-92 53z" fill="#d9edf0"/><path d="M716 132v18l92 53v-18z" fill="#5998a6"/><path d="M808 185v18l92-53v-18z" fill="#83b6bc"/><path d="m751 106 57-33 58 33-58 32z" fill="#fff5e5"/><path d="M751 106v15l57 33v-16z" fill="#b8734e"/><path d="M808 138v16l58-33v-15z" fill="#e9ab7d"/><path d="m800 104 8-5 9 5-9 5z" fill="#b8734e"/></g>
+</svg>
