@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="399" viewBox="0 0 1000 399" role="img">
+<title>Workshop Shell by Yeshwanth Reddy A R</title><desc>A forest-colored retro terminal presenting public software, machine learning, and data projects as a directory.</desc>
+<defs><pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#b8e3c8" opacity=".09"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="399" rx="16" fill="#253b38"/><rect x="16" y="16" width="968" height="367" rx="11" fill="#293f36"/><rect x="16" y="16" width="968" height="367" rx="11" fill="url(#scan)"/><rect x="16" y="16" width="968" height="46" rx="11" fill="#e0e8c9"/>
+<circle cx="43" cy="39" r="5" fill="#ac4d2c" stroke="none"/><circle cx="63" cy="39" r="5" fill="#806530" stroke="none"/><circle cx="83" cy="39" r="5" fill="#4e7557" stroke="none"/>
+<text x="500" y="45" font-family="monospace" font-size="16" fill="#253b38" text-anchor="middle" font-weight="bold">yeshwanthreddyar / workshop</text>
+<text x="44" y="110" font-family="monospace" font-size="17" fill="#f2d06b" >~/projects $ whoami</text>
+<text x="43" y="178" font-family="monospace" font-size="50" fill="#c9ecd4" font-weight="bold" letter-spacing="-1.4">Yeshwanth Reddy A R</text>
+<text x="44" y="220" font-family="monospace" font-size="19" fill="#f2d06b" >~/projects $ ls --featured</text>
+<path d="M46 240H948" fill="none" stroke="#64877a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="47" y="277" font-family="monospace" font-size="20" fill="#c9ecd4" >./vision/ai-gym-coach</text><text x="929" y="277" font-family="monospace" font-size="16" fill="#c9ecd4" text-anchor="end">CAMERA + POSE</text>
+<text x="47" y="312" font-family="monospace" font-size="20" fill="#c9ecd4" >./web/portfolio</text><text x="929" y="312" font-family="monospace" font-size="16" fill="#c9ecd4" text-anchor="end">DJANGO + TEMPLATES</text>
+<text x="47" y="345" font-family="monospace" font-size="20" fill="#c9ecd4" >./data/retail-store</text><text x="929" y="345" font-family="monospace" font-size="16" fill="#c9ecd4" text-anchor="end">POWER BI + DAX</text>
+<rect x="47" y="363" width="13" height="8" rx="0" fill="#f2d06b"/>
+</svg>
