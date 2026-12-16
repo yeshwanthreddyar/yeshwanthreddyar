@@ -1,68 +1,79 @@
-[![Field Notes · Yeshwanth Reddy A R · Python, applied AI, analytics](profile-looks/field-notes.svg)](https://yeshwanth-portfolio.onrender.com/)
+<div align="center">
 
-# Yeshwanth Reddy A R
+[![Yeshwanth Reddy A R](<https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10233D,100:176EB1&text=Yeshwanth%20Reddy%20A%20R&fontColor=ffffff&fontSize=46&fontAlignY=40>)](https://yeshwanth-portfolio.onrender.com/)
 
-**Python web development · Applied AI · Data analytics**
+# Applied AI · Python Backend · Data Analytics
 
-[Live portfolio ↗](https://yeshwanth-portfolio.onrender.com/) · [Repositories](https://github.com/yeshwanthreddyar?tab=repositories) · [Skills](#languages--tools) · [Featured projects](#featured-projects)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;pause=1300&amp;color=399EE8&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Applied%20AI%20and%20Python%20engineering%3BMultilingual%20video%20and%20computer%20vision%3BBackend%20APIs%20and%20data%20analytics" alt="Applied AI and Python engineering, multilingual video and computer vision, backend APIs and data analytics" />
+
+[![Portfolio](<https://img.shields.io/badge/Live%20portfolio-176EB1?style=for-the-badge>)](https://yeshwanth-portfolio.onrender.com/)
+[![LinkedIn](<https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin>)](https://www.linkedin.com/in/yeshwanth-reddy-a-r-91810225a/)
+[![Repositories](<https://img.shields.io/badge/Repositories-243D55?style=for-the-badge&logo=github>)](https://github.com/yeshwanthreddyar?tab=repositories)
+
+</div>
+
+---
 
 ## About me
 
-I’m a **B.Tech Computer Science and Engineering graduate** from **Presidency University, Bengaluru** (May 2026). I like working on the parts of a project that connect the pieces: a browser to a Python backend, camera input to useful feedback, or raw sales data to a report someone can explore.
+I'm a **B.Tech Computer Science and Engineering graduate** from Presidency University, Bengaluru. I enjoy building the parts that connect an interface to a backend, a model to a usable feature, or a dataset to a dashboard people can explore. I’m open to early-career roles in **AI/ML, Python software engineering, and data analytics**.
 
-My projects span three areas: **web apps and APIs**, **computer vision and multilingual ML**, and **Power BI dashboards**. The examples below show where I’ve used each one.
+## Current focus
 
-## Languages & tools
+- **Applied AI:** multilingual narration, computer vision, and checking the quality of model outputs.
+- **Backend engineering:** Python APIs, authentication, validation, and automated tests.
+- **LLM development:** hands-on training with retrieval-augmented generation (RAG), LangChain, and agent workflows.
+- **Analytics:** SQL, data preparation, and DAX measures for Power BI reports.
 
-| Area | Skills |
+## Technology stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,pytorch,react,js,mysql,docker,git&amp;perline=5" alt="Python, Django, FastAPI, Flask, PyTorch, React, JavaScript, MySQL, Docker and Git" />
+</div>
+
+| Area | Tools and skills |
 | :--- | :--- |
-| **Languages** | Python, SQL, JavaScript |
-| **Web & APIs** | Django, Flask, FastAPI, React.js, HTML, CSS, REST APIs |
-| **Applied AI & computer vision** | PyTorch, OpenCV, MediaPipe, pose estimation |
-| **Data analysis & BI** | pandas, NumPy, Microsoft Excel, Power BI, Power Query, DAX |
-| **Databases & SQL** | MySQL, SQLite, Oracle SQL |
-| **Development** | Git, object-oriented programming |
+| **Backend & web** | Python, Django, FastAPI, Flask, REST APIs, React, JavaScript, HTML, CSS |
+| **Machine learning** | PyTorch, OpenCV, MediaPipe, model evaluation |
+| **Generative AI** | LLMs, prompt engineering, RAG, LangChain, vector databases |
+| **Data & BI** | SQL, Oracle Database, MySQL, SQLite, pandas, NumPy, Excel, Power BI, Power Query, DAX |
+| **Engineering** | Git, GitHub, Docker, pytest, API debugging |
+
+## A closer look: multilingual text-to-video
+
+~~~text
+English script → Translation → Regional-language narration
+                                        ↓
+                              Video assembly and export
+                                        ↓
+                           Flask preview and download
+~~~
+
+This is a **team project**. I owned the Flask preview/download feature and helped integrate translation and narration. When generation initially failed, I used a known-good clip to check assembly and export independently, then verified that a newly generated clip could be previewed and downloaded.
 
 ## Featured projects
 
-### 01 · AI Gym Coach
-**Python · FastAPI · JavaScript · MediaPipe · SQLite**
+| Project | What it does |
+| :--- | :--- |
+| **[Multilingual Text-to-Video & Action Recognition](https://github.com/yeshwanthreddyar/An-Integrated-Pipeline-for-Automated-Multilingual-Video-Generation-with-Semantic-Action-Recognition)** | Turns source text into narrated videos; a separate PyTorch component classifies actions in video clips. |
+| **[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** | Uses MediaPipe pose landmarks for rep counting and form cues, with a FastAPI and SQLite backend. |
+| **[RideX Bike Rentals](https://github.com/yeshwanthreddyar/ridex-bike-rentals)** | Django rental demo with an authenticated catalog, rental request forms, and staff management. |
+| **[Multilingual Voice Video Studio](https://github.com/yeshwanthreddyar/multilingual-voice-video-studio)** | A separate prototype for regional-language narration and local text-to-video generation. |
+| **[Retail Store Analytics](https://github.com/yeshwanthreddyar/Retail-Store)** | Power BI report with a retail data model and month-, quarter-, and year-to-date DAX measures. |
+| **[Django Portfolio](https://github.com/yeshwanthreddyar/Portfolio)** · **[Live demo](https://yeshwanth-portfolio.onrender.com/)** | Server-rendered project gallery with browser-side filters. |
 
-A workout app that turns webcam pose landmarks into rep counts and form cues for supported exercises. It also records training history and offers manual and timer modes for workouts without a camera.
+More analytics work: **[Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore)** · **[Real Estate](https://github.com/yeshwanthreddyar/Real_estate)** · **[Gym Dataset (Excel)](https://github.com/yeshwanthreddyar/Gym-Dataset)**
 
-[View source ↗](https://github.com/yeshwanthreddyar/AI-Gym-Coach)
+## GitHub activity
 
-### 02 · Django Portfolio
-**Python · Django · HTML · CSS · JavaScript**
+<div align="center">
 
-A live portfolio with server-rendered project cards and filters for browsing web, AI, and analytics work. The listings remain readable with JavaScript off, so the filters improve the page without being required to use it.
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=yeshwanthreddyar&theme=github-dark-blue&hide_border=true)](https://github.com/yeshwanthreddyar#year-list)
 
-[Open the demo ↗](https://yeshwanth-portfolio.onrender.com/) · [View source ↗](https://github.com/yeshwanthreddyar/Portfolio)
+[![Recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=yeshwanthreddyar&theme=github-dark&hide_border=true&radius=12)](https://github.com/yeshwanthreddyar#year-list)
 
-### 03 · Retail Store Analytics
-**Power BI · Power Query · DAX · Data modeling**
+</div>
 
-A sales report built around a retail fact table and customer, product, store, and calendar dimensions. The Power BI model includes month-, quarter-, and year-to-date DAX measures for comparing sales across reporting periods.
+## Let’s connect
 
-[View the report files and model notes ↗](https://github.com/yeshwanthreddyar/Retail-Store)
-
-### 04 · Multilingual Video Generation & Action Recognition
-**Python · PyTorch · M2M100 · Edge TTS · Flask**
-
-An academic project that translates English source text, generates regional-language narration, and assembles videos. A separate action-recognition stage classifies activities in clips using a model trained on UCF101.
-
-[Find the project in my portfolio ↗](https://yeshwanth-portfolio.onrender.com/)
-
-### 05 · BankBot
-**Python · Flask · HTML · Session state**
-
-A banking chatbot simulation. The public chat route uses keyword rules and session state to guide interactions such as a mini-statement request.
-
-[View source ↗](https://github.com/yeshwanthreddyar/bankbot)
-
-## More data projects
-
-- **[Sample SuperStore](https://github.com/yeshwanthreddyar/Sample-SuperStore):** A Power BI report for exploring sales and profitability by region, product, and shipping mode.
-- **[Real Estate](https://github.com/yeshwanthreddyar/Real_estate):** A Power BI report for exploring property prices, categories, and locations.
-
-<sub>Alternate profile designs: <a href="profile-looks/systems-lab.md">Systems Lab</a> · <a href="profile-looks/workshop-shell.md">Workshop Shell</a></sub>
+[Portfolio](https://yeshwanth-portfolio.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/yeshwanth-reddy-a-r-91810225a/) · [GitHub repositories](https://github.com/yeshwanthreddyar?tab=repositories)
