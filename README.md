@@ -55,6 +55,7 @@ This is a **team project**. I owned the Flask preview/download feature and helpe
 
 | Project | What it does |
 | :--- | :--- |
+| **[Sweety Glucose Tracker](https://github.com/yeshwanthreddyar/sweety-glucose-tracker)** | React, Express and PostgreSQL demo with account-isolated glucose logging, validation, daily and monthly reports, automated tests and Docker Compose. |
 | **[Multilingual Text-to-Video & Action Recognition](https://github.com/yeshwanthreddyar/An-Integrated-Pipeline-for-Automated-Multilingual-Video-Generation-with-Semantic-Action-Recognition)** | Turns source text into narrated videos; a separate PyTorch component classifies actions in video clips. |
 | **[AI Gym Coach](https://github.com/yeshwanthreddyar/AI-Gym-Coach)** | Uses MediaPipe pose landmarks for rep counting and form cues, with a FastAPI and SQLite backend. |
 | **[RideX Bike Rentals](https://github.com/yeshwanthreddyar/ridex-bike-rentals)** | Django rental demo with an authenticated catalog, rental request forms, and staff management. |
